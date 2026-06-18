@@ -1,0 +1,29 @@
+{
+  "name": "label-video-factory",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/run-turbo.mjs dev",
+    "dev:web": "pnpm --filter @lvf/web dev",
+    "dev:api": "pnpm --filter @lvf/api dev",
+    "build": "node scripts/run-turbo.mjs build",
+    "lint": "node scripts/run-turbo.mjs lint",
+    "typecheck": "node scripts/run-turbo.mjs typecheck",
+    "test": "node scripts/run-turbo.mjs test",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\" --ignore-path .gitignore"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.4"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "10.12.1",
+      "onFail": "warn"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

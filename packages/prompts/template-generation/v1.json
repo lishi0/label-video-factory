@@ -1,0 +1,6 @@
+{
+  "prompt_id": "template-generation",
+  "version": "1.0.0",
+  "purpose": "Convert approved script into executable editing template segments",
+  "output_schema": "TemplateDraft"
+}

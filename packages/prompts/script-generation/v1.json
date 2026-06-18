@@ -1,0 +1,6 @@
+{
+  "prompt_id": "script-generation",
+  "version": "1.0.0",
+  "purpose": "Generate original label-printer short video script from approved pattern and product facts",
+  "output_schema": "ScriptDraft"
+}

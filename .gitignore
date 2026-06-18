@@ -1,0 +1,40 @@
+node_modules/
+.pnpm-store/
+.turbo/
+.next/
+dist/
+out/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest-tmp/
+.venv/
+venv/
+*.egg-info/
+
+# Env
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# Legacy workflow outputs
+raw/*
+!raw/.gitkeep
+work/*
+!work/.gitkeep
+output/*
+!output/.gitkeep
+
+# Doc extraction temp
+docx_extracted.txt
+openapi-tmp.json
+
+# OS
+.DS_Store
+Thumbs.db

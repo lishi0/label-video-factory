@@ -1,0 +1,8 @@
+{
+  "name": "@lvf/celery-worker",
+  "private": true,
+  "scripts": {
+    "dev": "celery -A worker.celery_app worker --loglevel=info",
+    "test": "python -m pytest -q"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "project_name": "auto-cut",
+  "raw_dir": "raw",
+  "work_dir": "work",
+  "output_dir": "output",
+  "final_filename": "final.mp4",
+  "target": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_bitrate": "8M",
+    "audio_bitrate": "192k"
+  },
+  "rough_cut": {
+    "min_clip_seconds": 2.0,
+    "max_clip_seconds": 12.0,
+    "handle_seconds": 0.0,
+    "remove_silent_segments": false,
+    "silence_threshold_db": -35.0,
+    "silence_min_seconds": 0.8
+  }
+}

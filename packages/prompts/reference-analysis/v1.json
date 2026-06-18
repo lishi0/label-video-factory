@@ -1,0 +1,6 @@
+{
+  "prompt_id": "reference-analysis",
+  "version": "1.0.0",
+  "purpose": "Analyze reference video metadata into structured story pattern",
+  "output_schema": "ReferenceAnalysisResult"
+}

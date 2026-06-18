@@ -1,0 +1,10 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY workers/celery-worker/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY workers/celery-worker/ .
+
+CMD ["celery", "-A", "worker.celery_app", "worker", "--loglevel=info", "--concurrency=2"]
